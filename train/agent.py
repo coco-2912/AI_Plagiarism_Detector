@@ -1,5 +1,5 @@
-from predictor import predict_fn
-from perturbation import perturb_text
+from train.predictor import predict_fn
+from train.perturbation import perturb_text
 from feature_extraction.features_script import extract_features, stability_score
 
 
